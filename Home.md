@@ -1,1 +1,2 @@
-Welcome to the 42 wiki!
+### Funciones libc
+- [ft_isalpha]()
