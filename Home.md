@@ -5,6 +5,7 @@
 - [ft_isascii](#ft_isascii)
 - [ft_isprint](#ft_isprint)
 - [ft_strlen](#ft_strlen)
+- [ft_memset](#ft_memset)
 
 # ft_isalpha
 ```cpp
@@ -58,3 +59,13 @@ La cadena que pasamos como parámetro tiene la palabra clave ***const*** antes, 
 
 El valor devuelto por strlen() es de tipo `size_t`, **¿qué es?** Dejame explicar.
 >el tipo de datos `size_t` es un tipo que se utiliza para representar el tamaño de los objetos en bytes y, por lo tanto, el operador sizeof lo utiliza como tipo de retorno. Se garantiza que será lo suficientemente grande como para contener el tamaño del objeto más grande que el sistema host pueda manejar. Básicamente, el tamaño máximo permitido depende del compilador; si el compilador es de 32 bits, entonces es simplemente un typedef (es decir, un alias) para int sin firmar, pero si el compilador es de 64 bits, entonces sería un typedef para unsigned long long. El tipo de datos size_t nunca es negativo.
+
+# ft_memset
+```cpp
+void *ft_memset(void *str, int c, size_t len)
+```
+La función `ft_memset()` establece cada byte del bloque de memoria apuntado por ***str*** con el valor ***c***, hasta alcanzar ***len*** bytes.
+
+El valor de ***c*** se convertirá en un carácter sin signo, por lo que para establecer este valor en la cadena ***str***, tendremos que convertir la cadena ***str*** en un puntero a un carácter sin signo. Pero recuerda el valor devuelto, tenemos que devolver el primer parámetro de la función, la cadena void *str. Entonces, ¿cómo convertimos este parámetro sin cambiar el original? Piense en las variables temporales.
+
+>Para construir esta función, tendremos que declarar una variable temporal, un carácter sin signo *. Luego haremos toda nuestra manipulación en este puntero, sin tocar la cadena void *str original.
