@@ -7,31 +7,49 @@
 - [ft_strlen](#ft_strlen)
 
 # ft_isalpha
+```cpp
+int ft_isalpha(int c)
+```
 La función `isalpha()` devuelve un valor distinto de cero si el carácter pasado como parámetro *int* es una letra alfabética (minúsculas o mayúsculas).
 
 Si el carácter no es alfabético, la función `isalpha()` devuelve 0.
 
 # ft_isdigit
+```cpp
+int ft_isdigit(int c)
+```
 La función `isdigit()` devuelve un valor distinto de cero si el carácter pasado como parámetro *int* es un carácter de dígito decimal (0 - 9).
 
 Si el carácter no es un carácter de dígito decimal, la función `isdigit()` devuelve 0.
 
 # ft_isalnum
+```cpp
+int ft_isalnum(int c)
+```
 La función `isalnum()` devuelve un valor distinto de cero si el carácter pasado como parámetro *int* es alfabético o un carácter de dígito decimal.
 
 Si el carácter no es alfabético ni un carácter de dígito decimal, la funcaión `isalnum()` devuelve 0.
 
 # ft_isascii
+```cpp
+int ft_isascii(int c)
+```
 La función `isascii()` devuelve un valor distinto de cero si el carácter pasado como parámetro *int* es un carácter ASCII entre 0 y 0177 octal, esto significa caracteres entre 0 y 127 decimal, todos los caracteres que se muestran cuando escribe el comando man ascii.
 
 Si el carácter no es un carácter ASCII entre 0 y 0177 octal, la función `isascii()` devuelve 0.
 
 # ft_isprint
+```cpp
+int ft_isprint(int c)
+```
 La función `isprint()` devuelve un valor distinto de cero si el carácter pasado como parámetro *int8 es un carácter de impresión.
 
 Si el carácter no es un carácter de impresión, la función `isprint()` devuelve 0. Los caracteres de impresión son todos caracteres entre el decimal 32 y el decimal 126.
 
 # ft_strlen
+```cpp
+size_t ft_strlen(const char *str)
+```
 La función `strlen()` devuelve el número de caracteres antes del carácter *NULL* (\0) de terminación de la cadena.
 
 Si nuestra cadena es [abcde \ 0], strlen() regresará 5.
